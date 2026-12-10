@@ -1,0 +1,39 @@
+name: odev
+description: "WaterTrack - Basit su takip uygulaması (üniversite final projesi)."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Material ikonları (iOS stil ikonlar için)
+  cupertino_icons: ^1.0.8
+
+  # Yerel SQLite veritabanı (Room'un Flutter karşılığı)
+  sqflite: ^2.4.2+1
+
+  # Veritabanı dosya yolunu birleştirmek için
+  path: ^1.9.1
+
+  # Tarih/saat biçimlendirme ("yyyy-MM-dd", "HH:mm")
+  intl: ^0.20.3
+
+  # Sütun grafiği (MPAndroidChart'ın Flutter karşılığı)
+  fl_chart: ^1.3.1
+
+  # Durum yönetimi (ViewModel + LiveData'nın Flutter karşılığı)
+  provider: ^6.1.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
