@@ -22,11 +22,6 @@
 - fl_chart: grafik
 - intl: tarih ve saat biçimlendirme
 
-## Ekran Görüntüleri
-
-| Ana Sayfa | Geçmiş | İstatistik | Ayarlar |
-|---|---|---|---|
-| ![](screenshots/home.png) | ![](screenshots/history.png) | ![](screenshots/stats.png) | ![](screenshots/settings.png) |
 
 ## Kurulum
 
@@ -47,7 +42,7 @@ flutter test
 
 ## Geliştiriciler
 
-- Aysu [Soyad]
+- Aysu Şen
 - Aleyna Kılıç
 
 Ders sorumlusu: Dr. Öğr. Üyesi Muhammet Sinan Başarslan
